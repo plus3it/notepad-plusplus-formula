@@ -18,7 +18,7 @@ jobs:
         salt_state:
           - notepad-plusplus
         salt_pillar_root:
-          - ./tests/pillar/test-main
+          - ./tests/pillar/test-notepad-plusplus
     with:
       salt-os-version: ${{ matrix.os_version }}
       salt-state: ${{ matrix.salt_state }}
