@@ -76,7 +76,7 @@ Ensure NPP Admin Config Dir for {{ admin }} exists:
 Manage Notepad++ Updater Config:
   file.managed:
     - context:
-        npp_version: {{ npp_version}}
+        npp_version: {{ npp_version }}
     - makedirs: True
     - name: 'C:\Program Files\Notepad++\updater\gup.xml'
     - require:
