@@ -7,7 +7,9 @@ notepad-plusplus:
                         # 'https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.8.8/npp.8.8.8.Installer.x64.exe'
 
   config:               # Configuration-related settings for the installed application
-    npp_admins:         # User accounts that have admin rights (list)
-      - Administrator   # Used for designating which users are allowed to be
-      - LocalAdmin      # nagged if the auto-update service is configured
-      - ...
+    npp_admins:         # User accounts that have admin rights (list). Auto-update
+      - Administrator   # is disabled so users are not nagged to do something they
+      - LocalAdmin      # can't do; accounts in this list are still allowed to be nagged.
+      - ...             # The config state writes a config.xml that turns update
+                        # checks back on in each existing account's AppData, and
+                        # config.clean removes those AppData directories.

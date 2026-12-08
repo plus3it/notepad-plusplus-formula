@@ -2,7 +2,7 @@
 # vim: ft=sls
 
 {#- Get the `tplroot` from `tpldir` #}
-{%- set tplroot = tpldir.split('/' )[0] %}
+{%- set tplroot = tpldir.split('/')[0] %}
 {%- from tplroot ~ "/map.jinja" import mapdata as notepad_plusplus with context %}
 {%- set npp_version = notepad_plusplus.pkg.version %}
 {%- set npp_url = notepad_plusplus.pkg.installer_uri %}
@@ -39,6 +39,6 @@ Pre-flight Message:
   test.show_notification:
     - text: |-
         ---------------------------------------------
-        Will attempt to download Notepdd++ version
+        Will attempt to download Notepad++ version
         {{ npp_version }} from {{ npp_url }}
         ---------------------------------------------

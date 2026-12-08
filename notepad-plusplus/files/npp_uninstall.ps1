@@ -47,5 +47,3 @@ else {
     Write-Error "Binary found but '$Uninstaller' is missing. Manual cleanup required."
     exit 1
 }
-
-exit 100
