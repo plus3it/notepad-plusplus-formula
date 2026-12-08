@@ -9,7 +9,7 @@ notepad-plusplus:
   config:               # Configuration-related settings for the installed application
     npp_admins:         # User accounts that have admin rights (list). Auto-update
       - Administrator   # is disabled so users are not nagged to do something they
-      - LocalAdmin      # can't do; these accounts are still allowed to be nagged.
+      - LocalAdmin      # can't do; accounts in this list are still allowed to be nagged.
       - ...             # The config state writes a config.xml that turns update
                         # checks back on in each existing account's AppData, and
                         # config.clean removes those AppData directories.
